@@ -4,64 +4,64 @@
 # Puis lance : npm run sync-client
 
 ## IDENTITÉ
-PRENOM_DIRIGEANT: "{PRENOM_DIRIGEANT}"
-NOM_DIRIGEANT: "{NOM_DIRIGEANT}"
-NOM_ENTREPRISE: "{NOM_ENTREPRISE}"
-NOM_LEGAL: "{NOM_LEGAL}"
+PRENOM_DIRIGEANT: "El Mehdi"
+NOM_DIRIGEANT: "Benkirane Saadi"
+NOM_ENTREPRISE: "Mid-Eau"
+NOM_LEGAL: "BENKIRANE SAADI EL MEHDI"
 GENRE_DIRIGEANT: "masculin"
 
 ## CONTACT
-TELEPHONE: "{TELEPHONE}"
-TELEPHONE_URGENCE: "{TELEPHONE_URGENCE}"
-EMAIL: "{EMAIL}"
-ADRESSE: "{ADRESSE}"
-VILLE: "{VILLE}"
-CODE_POSTAL: "{CODE_POSTAL}"
-DEPARTEMENT: "{DEPARTEMENT}"
-REGION: "{REGION}"
-ZONE_INTERVENTION: "{VILLE} et {ZONE_KM}km autour"
-ZONE_KM: "{ZONE_KM}"
+TELEPHONE: "06 46 03 10 98"
+TELEPHONE_URGENCE: "06 46 03 10 98"
+EMAIL: "mideau.contact@gmail.com"
+ADRESSE: "184 ROUTE DE COUTY"
+VILLE: "Machilly"
+CODE_POSTAL: "74140"
+DEPARTEMENT: "Haute-Savoie"
+REGION: "Auvergne-Rhône-Alpes"
+ZONE_INTERVENTION: "Machilly et 30km autour"
+ZONE_KM: "30"
 
 ## HORAIRES
-HORAIRES_SEMAINE: "{HORAIRES_SEMAINE}"
-HORAIRES_SAMEDI: "{HORAIRES_SAMEDI}"
-HORAIRES_DIMANCHE: "{HORAIRES_DIMANCHE}"
-HORAIRES_URGENCE: "{HORAIRES_URGENCE}"
+HORAIRES_SEMAINE: "Lun-Ven: 8h00-18h00"
+HORAIRES_SAMEDI: "Sam: 9h00-13h00"
+HORAIRES_DIMANCHE: "Fermé"
+HORAIRES_URGENCE: "7j/7 24h/24"
 
 ## BRANDING
 COULEUR_PRIMAIRE_HUE: "245"
 COULEUR_ACCENT_HUE: "44"
 
 ## RÉSEAUX
-FACEBOOK_URL: "{FACEBOOK_URL}"
-INSTAGRAM_URL: "{INSTAGRAM_URL}"
-GOOGLE_URL: "{GOOGLE_URL}"
-DOMAINE: "{DOMAINE}"
+FACEBOOK_URL: ""
+INSTAGRAM_URL: ""
+GOOGLE_URL: ""
+DOMAINE: "www.votre-domaine.fr"
 
 ## LÉGAL
-SIRET: "{SIRET}"
-RGE: "{RGE}"
-ASSURANCE_DECENNALE: "{ASSURANCE_DECENNALE}"
+SIRET: "991 281 304 00014"
+RGE: ""
+ASSURANCE_DECENNALE: ""
 
 ## CHIFFRES
-ANNEES_EXPERIENCE: "{ANNEES_EXPERIENCE}"
-NOMBRE_INTERVENTIONS: "{NOMBRE_INTERVENTIONS}"
-NOTE_GOOGLE: "{NOTE_GOOGLE}"
-NOMBRE_AVIS: "{NOMBRE_AVIS}"
-ANNEE_CREATION: "{ANNEE_CREATION}"
-DELAI_INTERVENTION: "{DELAI_INTERVENTION}"
-DISPONIBILITE: "{DISPONIBILITE}"
-TAUX_SATISFACTION: "{TAUX_SATISFACTION}"
+ANNEES_EXPERIENCE: "1"
+NOMBRE_INTERVENTIONS: "100"
+NOTE_GOOGLE: "5"
+NOMBRE_AVIS: "10"
+ANNEE_CREATION: "2025"
+DELAI_INTERVENTION: "2h"
+DISPONIBILITE: "7j/7"
+TAUX_SATISFACTION: "98%"
 
 ## GÉO
-LATITUDE: "0"
-LONGITUDE: "0"
+LATITUDE: "46.2456"
+LONGITUDE: "6.3542"
 
 ## COMMUNES (séparées par des |)
-COMMUNES: "{COMMUNE_1}:{CODE_POSTAL_1}|{COMMUNE_2}:{CODE_POSTAL_2}|{COMMUNE_3}:{CODE_POSTAL_3}"
+COMMUNES: "Machilly:74140|Thonon-les-Bains:74200|Annemasse:74100|Evian-les-Bains:74500|Douvaine:74140|Bonneville:74130|La Roche-sur-Foron:74800|Cranves-Sales:74380"
 
 ## SERVICES (6 services — titre | description courte | description longue | icône Lucide | slug)
-SERVICE_1: "Dépannage urgent|Intervention rapide en moins de 2h pour toutes vos urgences plomberie.|Fuite d'eau, canalisation bouchée, dégât des eaux, panne de chaudière... Notre équipe intervient en urgence 7j/7 dans un rayon de {ZONE_KM} km autour de {VILLE}. Diagnostic sur place et réparation immédiate dans la majorité des cas.|Siren|/depannage-plomberie"
+SERVICE_1: "Dépannage urgent|Intervention rapide en moins de 2h pour toutes vos urgences plomberie.|Fuite d'eau, canalisation bouchée, dégât des eaux, panne de chaudière... Mid-Eau intervient en urgence 7j/7 dans un rayon de 30 km autour de Machilly. Diagnostic sur place et réparation immédiate dans la majorité des cas.|Siren|/depannage-plomberie"
 SERVICE_2: "Plomberie générale|Installation, remplacement et mise aux normes de vos équipements.|Robinetterie, tuyauterie, raccordements, WC, éviers, recherche de fuite... Nous intervenons pour tous vos travaux de plomberie, de l'installation neuve à la mise aux normes de vos installations existantes.|Wrench|/plomberie"
 SERVICE_3: "Salle de bain|Rénovation complète, douche italienne, adaptation PMR.|De la conception à la réalisation, nous prenons en charge votre projet de rénovation de salle de bain. Douche italienne, remplacement baignoire, accessibilité PMR, meuble vasque... Un interlocuteur unique du début à la fin.|Bath|/renovation-salle-de-bain"
 SERVICE_4: "Chauffage|Chaudière, pompe à chaleur, plancher chauffant, entretien annuel.|Installation et remplacement de chaudière gaz condensation, pompe à chaleur air-eau, plancher chauffant, radiateurs. Entretien annuel obligatoire et dépannage de votre système de chauffage.|Flame|/chauffage"
@@ -69,22 +69,22 @@ SERVICE_5: "Chauffe-eau|Remplacement, ballon thermodynamique, détartrage.|Rempl
 SERVICE_6: "Entretien|Contrats d'entretien chaudière et maintenance préventive.|L'entretien annuel de votre chaudière est obligatoire. Nous proposons des contrats d'entretien incluant la visite annuelle, le dépannage prioritaire et les pièces d'usure.|ClipboardCheck|/chauffage#entretien"
 
 ## TÉMOIGNAGES (nom | note | texte | date | source)
-TEMOIGNAGE_1: "{TEMOIN_1_NOM}|5|{TEMOIN_1_TEXTE}|{TEMOIN_1_DATE}|Google"
-TEMOIGNAGE_2: "{TEMOIN_2_NOM}|5|{TEMOIN_2_TEXTE}|{TEMOIN_2_DATE}|Google"
-TEMOIGNAGE_3: "{TEMOIN_3_NOM}|5|{TEMOIN_3_TEXTE}|{TEMOIN_3_DATE}|Google"
-TEMOIGNAGE_4: "{TEMOIN_4_NOM}|4|{TEMOIN_4_TEXTE}|{TEMOIN_4_DATE}|Google"
-TEMOIGNAGE_5: "{TEMOIN_5_NOM}|5|{TEMOIN_5_TEXTE}|{TEMOIN_5_DATE}|Google"
-TEMOIGNAGE_6: "{TEMOIN_6_NOM}|5|{TEMOIN_6_TEXTE}|{TEMOIN_6_DATE}|Google"
-TEMOIGNAGE_7: "{TEMOIN_7_NOM}|5|{TEMOIN_7_TEXTE}|{TEMOIN_7_DATE}|Google"
-TEMOIGNAGE_8: "{TEMOIN_8_NOM}|4|{TEMOIN_8_TEXTE}|{TEMOIN_8_DATE}|Google"
-TEMOIGNAGE_9: "{TEMOIN_9_NOM}|5|{TEMOIN_9_TEXTE}|{TEMOIN_9_DATE}|Google"
-TEMOIGNAGE_10: "{TEMOIN_10_NOM}|5|{TEMOIN_10_TEXTE}|{TEMOIN_10_DATE}|Google"
+TEMOIGNAGE_1: "M. Mougey|5|El Mehdi est intervenu rapidement pour une fuite sous lavabo. Très efficace, propre et prix correct. Je recommande !|2025-12-05|Google"
+TEMOIGNAGE_2: "Famille Jacquod|5|Rénovation de notre salle de bain à Thonon. Résultat superbe, El Mehdi est sérieux et respecte les délais.|2025-11-18|Google"
+TEMOIGNAGE_3: "M. Tornare|5|Dépannage chaudière un dimanche soir, arrivé en 1h30. Problème réglé rapidement, très professionnel !|2026-01-12|Google"
+TEMOIGNAGE_4: "Mme Pillet|4|Installation ballon thermodynamique. Bonne installation, El Mehdi a bien expliqué le fonctionnement.|2025-10-22|Google"
+TEMOIGNAGE_5: "M. Dumont|5|Recherche de fuite dans le plancher, travail minutieux et résultat sans dégâts. Excellent plombier !|2026-01-30|Google"
+TEMOIGNAGE_6: "Famille Borcard|5|Pose douche italienne à Douvaine. Travail soigné, carrelage impeccable, on est très contents.|2025-12-20|Google"
+TEMOIGNAGE_7: "M. Chevallay|5|Entretien chaudière annuel, ponctuel et professionnel. Mid-Eau est notre plombier attitré depuis.|2026-02-05|Google"
+TEMOIGNAGE_8: "Mme Gex|4|Débouchage urgent un samedi matin. Réactif et efficace, tarif raisonnable pour le week-end.|2026-01-20|Google"
+TEMOIGNAGE_9: "M. Martinet|5|Remplacement complet tuyauterie ancienne. Devis clair, travail propre, aucune mauvaise surprise.|2025-11-10|Google"
+TEMOIGNAGE_10: "Famille Pellaton|5|Mid-Eau a installé notre plancher chauffant. Excellent travail, bien organisé. Hautement recommandé !|2025-10-08|Google"
 
 ## ADMIN
 ADMIN_PASSWORD: "1234"
 
 ## SEO
-META_TITLE_ACCUEIL: "Plombier {VILLE} — {NOM_ENTREPRISE} | Dépannage 7j/7"
-META_DESC_ACCUEIL: "Plombier chauffagiste à {VILLE}. Dépannage urgent 7j/7, installation, rénovation salle de bain, chauffage. Devis gratuit."
-DESCRIPTION_ENTREPRISE: "Plombier chauffagiste à {VILLE}. Dépannage urgent 7j/7, installation, rénovation salle de bain, chauffage. Devis gratuit."
-SLOGAN: "Votre plombier à {VILLE} — Dépannage {DISPONIBILITE}, intervention rapide"
+META_TITLE_ACCUEIL: "Plombier Machilly — Mid-Eau | Dépannage 7j/7"
+META_DESC_ACCUEIL: "Plombier chauffagiste à Machilly (74). Mid-Eau : dépannage urgent 7j/7, installation, rénovation salle de bain, chauffage. Devis gratuit."
+DESCRIPTION_ENTREPRISE: "Mid-Eau, plombier-chauffagiste à Machilly (74), intervient dans tout le secteur Haute-Savoie pour le dépannage urgent, la rénovation sanitaire et l'installation de chauffage."
+SLOGAN: "Votre plombier à Machilly — Dépannage 7j/7, intervention rapide"
